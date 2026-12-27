@@ -25,4 +25,4 @@ python3 benchmark.py example.csv
 
 Word error rate is the total number of word insertions, deletions and substitutions divided by the total reference word count. Accents remain significant. Case and punctuation except apostrophes are ignored. The script reports median and nearest-rank p95 latency. With only two clips p95 is simply the maximum. No vendor performance is implied.
 
-[NotchKit](https://github.com/Rizzo567/notch-kit) · [Hearly demo](https://github.com/Rizzo567/hearly) · MIT
+[NotchKit](https://github.com/Rizzo567/notch-kit) · [Hearly design notes](https://github.com/Rizzo567/hearly) · MIT
