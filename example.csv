@@ -1,0 +1,5 @@
+clip,model,reference,output,latency_ms
+a,fixture-A,Open the window,Open a window,500
+b,fixture-A,Caffè per due,Caffè per due,300
+a,fixture-B,Open the window,Open the window,590
+b,fixture-B,Caffè per due,Caffè per due,490
